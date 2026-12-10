@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halcyon — Hair, Makeup &amp; Wax Studio</title>
+<meta name="description" content="Halcyon. A quiet, light-filled studio for hair, makeup and waxing. Book your appointment online in under a minute.">
+<meta name="theme-color" content="#120b0c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="01-salon-interior.webp">
+<link rel="stylesheet" href="style.css">
+<noscript><style>.curtain{display:none}.reveal{opacity:1!important;transform:none!important;filter:none!important}.scene:first-child{opacity:1}</style></noscript>
+</head>
+<body class="is-loading">
+
+<div class="curtain" aria-hidden="true">
+  <div class="curtain__panel curtain__panel--l"></div>
+  <div class="curtain__panel curtain__panel--r"></div>
+  <div class="curtain__mark">
+    <span class="curtain__a">H</span>
+    <span class="curtain__line"></span>
+    <span class="curtain__sub">Halcyon</span>
+  </div>
+</div>
+
+<div class="stage" aria-hidden="true">
+  <div class="scene" data-img="01-salon-interior" style="--pos:50% 55%"></div>
+  <div class="scene" data-img="08-lounge" style="--pos:55% 55%"></div>
+  <div class="scene" data-img="02-blowout" style="--pos:60% 50%"></div>
+  <div class="scene" data-img="03-balayage" style="--pos:55% 50%"></div>
+  <div class="scene" data-img="04-makeup-vanity" style="--pos:50% 55%"></div>
+  <div class="scene" data-img="05-bridal" style="--pos:55% 50%"></div>
+  <div class="scene" data-img="06-treatment-room" style="--pos:50% 55%"></div>
+  <div class="scene" data-img="07-wax-still" style="--pos:55% 55%"></div>
+  <div class="scene" data-img="01-salon-interior" style="--pos:30% 60%"></div>
+  <div class="scene" data-img="08-lounge" style="--pos:70% 50%"></div>
+  <div class="stage__glow"></div>
+  <div class="stage__scrim"></div>
+  <div class="stage__grain"></div>
+</div>
+
+<header class="nav">
+  <a class="nav__logo" href="#arrival" aria-label="Halcyon, back to top">Halcyon</a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="#hair">Hair</a>
+    <a href="#makeup">Makeup</a>
+    <a href="#wax">Wax</a>
+    <a href="#services">Services</a>
+  </nav>
+  <button class="nav__cta" type="button" data-tempo-open>Book now</button>
+</header>
+
+<nav class="rail" aria-label="Scenes"></nav>
+
+<main>
+
+  <section class="act act--hero" id="arrival" data-scene="0" data-label="Arrival">
+    <div class="hero">
+      <p class="eyebrow reveal">Hair &nbsp;·&nbsp; Makeup &nbsp;·&nbsp; Wax</p>
+      <h1 class="hero__title" aria-label="Halcyon"><span class="letters">Halcyon</span></h1>
+      <p class="hero__tag reveal">Beautiful, <em>without the rush.</em></p>
+      <div class="hero__actions reveal">
+        <button class="pill" type="button" data-tempo-open><span>Book an appointment</span></button>
+      </div>
+    </div>
+    <a class="cue" href="#studio" aria-label="Scroll to enter the studio">
+      <span>Enter the studio</span>
+      <i></i>
+    </a>
+  </section>
+
+  <section class="act act--right" id="studio" data-scene="1" data-label="The Studio">
+    <div class="copy">
+      <p class="eyebrow reveal">The Studio</p>
+      <h2 class="reveal">A room made for<br><em>an unhurried hour.</em></h2>
+      <p class="body reveal">Soft light, warm brass, fresh flowers on the marble. Three disciplines under one roof, so your hair, your face and your skin can all be looked after in a single visit.</p>
+    </div>
+  </section>
+
+  <section class="act act--left" id="hair" data-scene="2" data-label="Hair">
+    <div class="copy">
+      <p class="eyebrow reveal">Hair &nbsp;·&nbsp; Cut &amp; Finish</p>
+      <h2 class="reveal">Shape that<br><em>moves with you.</em></h2>
+      <p class="body reveal">A consultation first, always. We cut for your texture, your routine and the way you actually wear it, then finish with a blow-dry that lasts well beyond the door.</p>
+      <button class="link reveal" type="button" data-tempo-open data-tempo-service="cut">Book a cut &amp; finish <i>→</i></button>
+    </div>
+  </section>
+
+  <section class="act act--right" id="colour" data-scene="3" data-label="Colour">
+    <div class="copy">
+      <p class="eyebrow reveal">Hair &nbsp;·&nbsp; Colour</p>
+      <h2 class="reveal">Colour painted<br><em>by hand.</em></h2>
+      <p class="body reveal">Balayage, glosses and soft dimension, blended strand by strand so it grows out as beautifully as it goes in.</p>
+      <button class="link reveal" type="button" data-tempo-open data-tempo-service="balayage">Book balayage <i>→</i></button>
+    </div>
+  </section>
+
+  <section class="act act--left" id="makeup" data-scene="4" data-label="Makeup">
+    <div class="copy">
+      <p class="eyebrow reveal">Makeup</p>
+      <h2 class="reveal">Your face,<br><em>only more so.</em></h2>
+      <p class="body reveal">Skin that looks like skin, with a little more glow. Soft glam for a dinner, a shoot or just because, applied by artists who listen first.</p>
+      <button class="link reveal" type="button" data-tempo-open data-tempo-service="glam">Book soft glam <i>→</i></button>
+    </div>
+  </section>
+
+  <section class="act act--right" id="bridal" data-scene="5" data-label="Bridal">
+    <div class="copy">
+      <p class="eyebrow reveal">Makeup &nbsp;·&nbsp; Bridal</p>
+      <h2 class="reveal">The day,<br><em>held gently.</em></h2>
+      <p class="body reveal">A trial, a plan, and a calm morning. Bridal hair and makeup that photographs beautifully and still feels like you at midnight.</p>
+      <button class="link reveal" type="button" data-tempo-open data-tempo-service="bridal">Book a bridal trial <i>→</i></button>
+    </div>
+  </section>
+
+  <section class="act act--left" id="wax" data-scene="6" data-label="Wax">
+    <div class="copy">
+      <p class="eyebrow reveal">Wax &nbsp;·&nbsp; Skin</p>
+      <h2 class="reveal">Quiet, quick<br><em>and kind to skin.</em></h2>
+      <p class="body reveal">A private treatment room, gentle warm wax and a therapist who never makes it awkward. In and out in less time than you think.</p>
+      <button class="link reveal" type="button" data-tempo-open data-tempo-service="brows">Book brows &amp; wax <i>→</i></button>
+    </div>
+  </section>
+
+  <section class="act act--right" id="ritual" data-scene="7" data-label="The Ritual">
+    <div class="copy">
+      <p class="eyebrow reveal">The Details</p>
+      <h2 class="reveal">Small things,<br><em>done properly.</em></h2>
+      <p class="body reveal">Fresh towels, single-use applicators, hospital-grade hygiene and a cup of tea waiting. It is the sum of the small things that you notice most.</p>
+    </div>
+  </section>
+
+  <section class="act act--services" id="services" data-scene="8" data-label="Services">
+    <div class="services">
+      <div class="services__head">
+        <p class="eyebrow reveal">The Menu</p>
+        <h2 class="reveal">Choose, then <em>book.</em></h2>
+        <p class="body reveal">Every treatment is bookable in a few taps. Pick one and the next open time is waiting.</p>
+      </div>
+      <div class="menu reveal" id="menu"></div>
+    </div>
+  </section>
+
+  <section class="act act--reserve" id="visit" data-scene="9" data-label="Visit">
+    <div class="reserve">
+      <div class="reserve__intro">
+        <p class="eyebrow reveal">Your Appointment</p>
+        <h2 class="reveal">Come and<br><em>sit down.</em></h2>
+        <dl class="facts reveal">
+          <div><dt>Hours</dt><dd>Tue to Sat 9 am – 7 pm<br>Sun 10 am – 4 pm</dd></div>
+          <div><dt>Find us</dt><dd>22 Linden Row<br>Old Town</dd></div>
+          <div><dt>Call</dt><dd>+1 (555) 014 3300<br>hello@halcyon.example</dd></div>
+        </dl>
+      </div>
+
+      <div class="book reveal">
+        <p class="book__title">Book online</p>
+        <p class="book__sub">Pick a service, a stylist and a time. You will have a confirmation email and a reminder text before you have put your phone down.</p>
+        <button class="btn" type="button" data-tempo-open><span>Choose a time</span></button>
+        <ul class="book__perks">
+          <li>Free reschedule up to 24 hours ahead</li>
+          <li>Reminder text the day before</li>
+          <li>No account, no app to download</li>
+        </ul>
+        <p class="book__by">Online booking by <a href="https://tempo.sulosystems.com" target="_blank" rel="noopener">Tempo</a></p>
+      </div>
+    </div>
+
+    <footer class="foot">
+      <span>© <span id="year">2026</span> Halcyon</span>
+      <span>Hair · Makeup · Wax</span>
+      <a href="#arrival">Back to the door ↑</a>
+    </footer>
+  </section>
+
+</main>
+
+<aside class="demo-note" aria-label="About this demo">
+  <span>Demo site by <a href="https://sulosystems.com" target="_blank" rel="noopener">Sulo Systems</a> · bookings by <a href="https://tempo.sulosystems.com" target="_blank" rel="noopener">Tempo</a></span>
+</aside>
+
+<div class="toasts" aria-live="polite"></div>
+
+<script src="main.js" defer></script>
+</body>
+</html>
